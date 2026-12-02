@@ -1319,3 +1319,6 @@ mTLS,mutual transport layer security - it is a protocol for security and authent
 party,some type of customer: private or corporate,3,2026-11-29T23:09:31.258448800
 token (security),it's a text or file for authentication and/or authorisation,8,2026-11-30T23:47:36.982533800
 Spring bean,It is a Java class managed by inversion control,9,2026-11-30T23:48:59.900822500
+data governance,customer data is managed. managed aspects are privacy and security. for structure 'data governance' has rules; processes and models.,10,2026-12-02T23:17:27.316552300
+VDE,value delivery engine - participants are agile teams. they plan the upcoming period (PI).,9,2026-12-02T23:19:29.740871500
+accessibility,accessibility makes software avilable for people with variable level of abilities.,10,2026-12-02T23:21:21.477787100
