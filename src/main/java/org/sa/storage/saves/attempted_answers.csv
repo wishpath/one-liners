@@ -1322,3 +1322,7 @@ Spring bean,It is a Java class managed by inversion control,9,2026-11-30T23:48:5
 data governance,customer data is managed. managed aspects are privacy and security. for structure 'data governance' has rules; processes and models.,10,2026-12-02T23:17:27.316552300
 VDE,value delivery engine - participants are agile teams. they plan the upcoming period (PI).,9,2026-12-02T23:19:29.740871500
 accessibility,accessibility makes software avilable for people with variable level of abilities.,10,2026-12-02T23:21:21.477787100
+Loki (IT),it is application that takes care of logs. It reads the data from log files and sends that data ir real time. Elastic is ususually used together to search and view this log data.,8,2026-12-03T22:58:45.803979
+distributed tracing,a single trace is followed through multiple services and processes that are included. It reveals where performance bottlenecks; where exceptions happen and what processes; services and APIs are included into specific action that is traced.,10,2026-12-03T23:02:42.293617100
+daemon,daemon is a background application; that doe's not have interaction with a user; meanwhile working in the background.,10,2026-12-03T23:04:14.290285100
+A B testing,it is so called split testing. It compares how two versions perform. A and B stands for different versions.,10,2026-12-03T23:05:24.863929300
