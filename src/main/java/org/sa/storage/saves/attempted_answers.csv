@@ -1326,3 +1326,6 @@ Loki (IT),it is application that takes care of logs. It reads the data from log 
 distributed tracing,a single trace is followed through multiple services and processes that are included. It reveals where performance bottlenecks; where exceptions happen and what processes; services and APIs are included into specific action that is traced.,10,2026-12-03T23:02:42.293617100
 daemon,daemon is a background application; that doe's not have interaction with a user; meanwhile working in the background.,10,2026-12-03T23:04:14.290285100
 A B testing,it is so called split testing. It compares how two versions perform. A and B stands for different versions.,10,2026-12-03T23:05:24.863929300
+vertex,i do not know,0,2026-12-04T23:23:54.888165100
+domain (DDD),domain a single concern within a company/organisations; where ubuiquitous language and terminology is used. For example: sails; customer support.,10,2026-12-04T23:31:02.130028200
+interface in Java,strucure within java; that obligates what the implementing class has to have: what methods.,10,2026-12-04T23:32:21.616708
