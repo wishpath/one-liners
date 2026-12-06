@@ -1329,3 +1329,7 @@ A B testing,it is so called split testing. It compares how two versions perform.
 vertex,i do not know,0,2026-12-04T23:23:54.888165100
 domain (DDD),domain a single concern within a company/organisations; where ubuiquitous language and terminology is used. For example: sails; customer support.,10,2026-12-04T23:31:02.130028200
 interface in Java,strucure within java; that obligates what the implementing class has to have: what methods.,10,2026-12-04T23:32:21.616708
+semantic search,it maps text to the meaning; it can separate word roots from suffixes and prefixes; it can understand synonyms; it can skip overly common words from the seach. When the search is done; a meaning is matched,5,2026-12-05T13:51:46.699707900
+semantic search,it maps texts to mutidimentional vectors. This mapping captuare meaning of the text. When searching; all the parameters of vectors are matched (basically a meaning),8,2026-12-06T21:36:00.923845600
+vertex,vertex is a node in a graph,10,2026-12-06T21:37:02.358926300
+PI planning activities,teams gather togeter; they allign activities and goals for the upcomming period.,9,2026-12-06T21:39:14.100904400
