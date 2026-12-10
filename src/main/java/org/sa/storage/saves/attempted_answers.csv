@@ -1335,3 +1335,4 @@ vertex,vertex is a node in a graph,10,2026-12-06T21:37:02.358926300
 PI planning activities,teams gather togeter; they allign activities and goals for the upcomming period.,9,2026-12-06T21:39:14.100904400
 span,it represents a single process in a single place.,4,2026-12-09T22:11:31.434309400
 batch (database),it a limited set of results of sql select. content is limited and filtered. example LIMIT 100,8,2026-12-09T22:14:04.719965900
+span,it represent a single action whithin a task,8,2026-12-10T23:50:43.611079900
