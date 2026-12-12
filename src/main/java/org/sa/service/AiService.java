@@ -17,8 +17,8 @@ import java.util.regex.Pattern;
 
 public class AiService {
   private final ConceptPicker act;
-  private final AiClient evaluatorAi = new AiClient().setModelGpt5();
-  private AiClient answersAi = new AiClient().setModelGpt5();
+  private final AiClient evaluatorAi = new AiClient().setModelGpt6Luna();
+  private AiClient answersAi = new AiClient().setModelGpt6Luna();
   private final ScoreService scoreService;
   private final NotTodayService notTodayService;
 
