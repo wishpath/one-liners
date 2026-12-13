@@ -1336,3 +1336,7 @@ PI planning activities,teams gather togeter; they allign activities and goals fo
 span,it represents a single process in a single place.,4,2026-12-09T22:11:31.434309400
 batch (database),it a limited set of results of sql select. content is limited and filtered. example LIMIT 100,8,2026-12-09T22:14:04.719965900
 span,it represent a single action whithin a task,8,2026-12-10T23:50:43.611079900
+CC1 CC2 CC3 CC4,Criticality level — it describes how crucial the service is for the business. Criticality level is a whole number and each service to criticality 1 to 4 based on how important it is and how much risk it brings. If service is something a bussiness cannot run without; it is assigned to CC1.,7,2026-12-12T22:58:47.742091300
+upkeep,x,0,2026-12-13T20:09:34.964678300
+portfolio management team,x,0,2026-12-13T20:09:57.381582
+harness (verb),benefit. take benefit from positive situation. we can harness profit since it's a good year.,4,2026-12-13T20:11:21.371326400
