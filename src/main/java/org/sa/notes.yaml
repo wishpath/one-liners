@@ -18,11 +18,9 @@ maybe no, not needed:
 how to:
   - add submodule:
     - git submodule add <repository-link> <target-folder>
-  - update submodules:
+  - update submodules (regular):
     - git submodule update --remote --merge
     - then commit
-  - tone down the definitions color in .concepts:
-    - Settings > ... > File Types > "+" > in the "line comment" put "="
 
 top up openAI:
   - https://platform.openai.com/settings/organization/billing/overview
