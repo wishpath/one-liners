@@ -39,6 +39,7 @@ public class CheckConceptsAttemptsAPP {
 
   }
 
+
   private static AttemptRecord parseLineToAttempt(String line) {
     String[] parts = line.split(",", 4);
     if (parts.length < 4) return null;
