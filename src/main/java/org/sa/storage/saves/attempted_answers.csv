@@ -1343,3 +1343,5 @@ harness (verb),benefit. take benefit from positive situation. we can harness pro
 portfolio management team,any team that manages multiple projects or other responsibilities,5,2026-12-14T23:52:25.768351900
 harness (verb),benefit. to make a good use of resources. we can harness our time in order so achieve something productive.,7,2026-12-14T23:54:13.138177500
 upkeep,resources that takes to keep something going,8,2026-12-16T23:31:02.737709500
+portfolio management team,team that manages multiple services; initiatives; projects; investments etc.,10,2026-12-17T00:20:43.474591900
+database transaction,database transaction contains a multiple database actions. Trascaction succeeds only if all individual actions succeeds as well. A single failed actions makes transaction failed.,10,2026-12-17T00:22:08.959639900

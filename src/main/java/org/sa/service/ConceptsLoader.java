@@ -1,7 +1,6 @@
 package org.sa.service;
 
 import org.sa.a_config.FilePath;
-import org.sa.a_config.Props;
 import org.sa.console.Colors;
 import org.sa.dto.ConceptDTO;
 import org.sa.util.FileUtil;
@@ -72,8 +71,6 @@ public class ConceptsLoader {
   private static String getValidatedUserAnswerInstruction(List<String> fileLines, String validContentKey) {
 
     String UserAnswerInstructionLineInFile = fileLines.get(USER_ANSWER_INSTRUCTION);
-    if (UserAnswerInstructionLineInFile.equals(Props.DEFAULT_USER_ANSWER_INSTRUCTION))
-      return Props.DEFAULT_USER_ANSWER_INSTRUCTION;
 
     if (!UserAnswerInstructionLineInFile.contains(validContentKey))
       throw new IllegalArgumentException(
