@@ -30,9 +30,10 @@ public class AiService {
   public ConceptDTO evaluateUserExplanationWithAI(ConceptDTO concept, String userInputDefinitionAttempt) throws IOException {
 
     String instructionToEvaluateUserInput = getIndividualInstructionToEvaluateUserInput(concept, userInputDefinitionAttempt);
-    System.out.println("TEMP PRINTING INSTRUCTION HERE");
-    System.out.println(instructionToEvaluateUserInput);
-    System.out.println(concept.aiEvaluateInstruction);
+    String instructionToEvaluateUserInputForPrinting = "\t\t\t" + instructionToEvaluateUserInput.replace("\n", "\n\t\t\t");
+    System.out.println(Colors.RED + "\tTEMP PRINTING INSTRUCTION HERE" + Colors.RESET);
+    System.out.println(instructionToEvaluateUserInputForPrinting);
+    System.out.println("\n\t" + concept.aiEvaluateInstruction.replace(".", ".\n\t"));
 
     //AI evaluation
     String answer = evaluatorAi.getAnswer(instructionToEvaluateUserInput) + "\n";
@@ -72,7 +73,7 @@ public class AiService {
   }
 
   public static String getIndividualInstructionToEvaluateUserInput(ConceptDTO concept, String input) {
-    String instruction =
+    return
             "User has attempted to describe this key: "
             + "\n\"" + concept.key + "\"\n\n"
             + "User has provided this answer: "
@@ -88,6 +89,5 @@ public class AiService {
             + "*/10"
             + "\nSecond line: math fomula of how you have added the evaluation points. (Put hhe result of this math formula as the first line)\n"
             + "Then optional part for each element that did not receive maximum score (separated by blank line): mention how to improve this element (super laconic please)";
-    return instruction;
   }
 }
