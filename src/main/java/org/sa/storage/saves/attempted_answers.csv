@@ -1350,3 +1350,6 @@ span,it represents a single action in the request or the process,10,2026-12-17T0
 MVP,minimum viable product. it is typically an app. scale is minimal. a major functional requirement that is has a main function that a user can use. the target is an early adopter client.,10,2026-12-17T00:40:48.859755500
 upkeep,amount of work it takes to keep a project or something else in a good condition,10,2026-12-20T23:52:28.273955600
 turf,it is area of expertise. It might belong to a person,9,2026-12-20T23:53:09.845350
+bean factory,implements inversion of control in spring framework,10,2026-12-21T23:42:44.045820800
+harness (verb),use opportunities and resources properly to achieve some goals. e.g.: harness your time to achieve your goals,10,2026-12-21T23:44:39.554951800
+Jetty,java. web server.,7,2026-12-21T23:45:20.738221800
