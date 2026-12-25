@@ -1355,3 +1355,4 @@ harness (verb),use opportunities and resources properly to achieve some goals. e
 Jetty,java. web server.,7,2026-12-21T23:45:20.738221800
 BOM,binary order mark. defines the format/encoding of the file,7,2026-12-22T23:53:26.578954
 component scanning (Spring),it is a way of managing beans. Clases are added. component scanning is about items marked by accontation: methods and classes. it helps to define beans,10,2026-12-23T23:42:20.808672100
+BOM,byte order mark. shows the format/encoding of a text file.,10,2026-12-25T23:56:24.298353
